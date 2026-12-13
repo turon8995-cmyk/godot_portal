@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://addons/portal/shaders/portal_surface.gdshader" id="1_portal_shader"]
+
+[resource]
+resource_local_to_scene = false
+shader = ExtResource("1_portal_shader")
+shader_parameter/portal_view = null
+shader_parameter/shape_mode = 0
+shader_parameter/rim_color = Color(0.91, 0.33, 0.16, 1)
+shader_parameter/rim_width = 0.1
+shader_parameter/distortion = 0.0016
+shader_parameter/active = 0.0
